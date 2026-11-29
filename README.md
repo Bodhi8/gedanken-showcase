@@ -14,7 +14,7 @@ The engine is general. Each market gets a **domain pack** built from its own cau
 | Gas to fertilizer earnings | US and European natural gas, nitrogen fertilizer margins, producer earnings and stocks | Running |
 | Power and AI data centers | Weather and data-center load, gas-set power prices, utility and power-producer earnings | Next |
 
-Built by **Brian Curry** at [Vector1](https://vector1.ai), a non-commercial research lab. The research code, causal models and datasets are private; this repository shows the approach and the results.
+Built by **Brian Curry** at [Vector1](https://vector1.ai), a non-commercial agentic research lab with one human and many AI agents. The research code, causal models and datasets are private; this repository shows the approach and the results.
 
 *Built with Claude as an AI collaborator. Brian sets the vision, the domains, the structure and the architecture, and draws on decades of experience across domains and technologies to drive the design, the novel elements and every round of iteration and improvement. He writes the judge's rules and approves every change that goes live. Claude builds, runs and tests within them.*
 
@@ -62,7 +62,7 @@ Ideas borrowed openly: propose-and-score search with automated evaluators (Alpha
 
 ## Chat with Brian
 
-Vector1 is a non-commercial research lab. These are the questions Gedanken keeps circling, and Brian is happy to compare notes on any of them:
+Vector1 is a non-commercial agentic research lab with one human and many AI agents. These are the questions Gedanken keeps circling, and Brian is happy to compare notes on any of them:
 
 - How often does a research process fool itself, and how would you know?
 - What happens to prices when millions of people ask the same AI for a view?
