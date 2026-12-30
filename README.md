@@ -20,14 +20,14 @@ Built by **Brian Curry** at [Vector1](https://vector1.ai), a non-commercial agen
 
 > All results below come from simulated or synthetic markets with known answers. No real-market performance is claimed, and nothing here is investment advice.
 
-## New: Gedanken Galaxy (alpha)
+## New: SiloQuant Galaxy (alpha)
 
-**[Ask the Galaxy](https://vector1.ai/demos/gedanken-galaxy/)** (also at gedanken.vector1.ai/galaxy/)
+**[Ask the Galaxy](https://vector1.ai/demos/siloquant-galaxy/)**
 
-Gedanken Galaxy runs a zoo of forecasting models on public natural gas, nitrogen fertilizer, corn and food price data, stores every forecast and test in a graph, and answers plain-English questions. Its rule is **Counted Galaxy Search** (patent pending, U.S. provisional application filed November 28, 2026): every idea the Galaxy has ever examined is counted in a hash-chained ledger, and every claim must clear a bar that rises with that count, in tiers set by the causal map.
+SiloQuant Galaxy (first published as Gedanken Galaxy) runs a zoo of forecasting models on public energy, fertilizer, grain and food data, stores every forecast and test in a graph, and answers plain-English questions. Its rule is **Counted Galaxy Search** (patent pending, U.S. provisional application filed November 28, 2026): every idea the Galaxy has ever examined is counted in a hash-chained ledger, and every claim must clear a bar that rises with that count, in tiers set by the causal map.
 
 - In 1,000 simulated markets with no edge, taking the best of 114 strategies at the usual bar claimed alpha 81% of the time. Counted Galaxy Search claimed it 3% of the time and found a planted edge in 36.5% of 400 markets that had one, against 25.8% for even counting.
-- On 21 years of public data, 297 ideas were scored. Tested one at a time, 93 look like edges; 11 survive, all on the nitrogen fertilizer price index (a budget-forecasting edge, not a tradable one).
+- On 21 years of public data, 654 ideas were scored. Tested one at a time, 100 look like edges; six survive, all on the nitrogen fertilizer price index (a budget-forecasting edge, not a tradable one).
 - Live forecasts go into a hash-chained shadow log before the data is published.
 
 The page reads a frozen, hashed snapshot. The engine, features and calibration are private.
